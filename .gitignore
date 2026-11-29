@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+
+# Dependencies / builds
+node_modules/
+dist/
+build/
+
+# Env
+.env
+.env.*
+
+# Local Claude settings
+.claude/settings.local.json
